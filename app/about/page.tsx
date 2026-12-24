@@ -27,7 +27,7 @@ export default function AboutPage() {
       </p>
       <p>
         The Marvel Cinematic Universe map currently holds {entries.length} entries and{' '}
-        {connections.length} mapped connections. DC, Star Wars and Middle-earth are next.
+        {connections.length} mapped connections. The <Link href="/middle-earth">Middle-earth atlas</Link> follows Tolkien’s books and their screen adaptations across the landscape.
       </p>
 
       <h2>The rules</h2>

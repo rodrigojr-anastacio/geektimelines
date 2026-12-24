@@ -42,18 +42,20 @@ const releaseMonth = (entry: Entry) =>
   entry.releaseDate && entry.releaseDate.length > 4 ? Number(entry.releaseDate.slice(5, 7)) : 13;
 
 const columnKey = (entry: Entry, mode: Mode) =>
-  mode === 'story' ? entry.inUniverseStart : releaseYear(entry);
+  mode === 'release' ? releaseYear(entry) :
+    entry.confidence === 'undated' ? 9998 : entry.confidence === 'future' ? 9999 : entry.inUniverseStart;
 const sortKey = (entry: Entry, mode: Mode) =>
   mode === 'story' ? entry.inUniverseStart * 100 : releaseYear(entry) * 100 + releaseMonth(entry);
 
 function columnLabels(key: number, mode: Mode): { label: string; sublabel: string } {
   if (mode === 'story') {
     if (key <= -1000) return { label: `${Math.abs(key)} BC`, sublabel: 'antiquity' };
-    if (key >= 2028) return { label: 'Announced', sublabel: 'no in-universe date' };
+    if (key === 9998) return { label: 'Undated', sublabel: 'story year unknown' };
+    if (key === 9999) return { label: 'Announced', sublabel: 'no in-universe date' };
     return { label: String(key), sublabel: 'in-universe year' };
   }
   if (key === 9999) return { label: 'TBA', sublabel: 'unscheduled' };
-  return { label: String(key), sublabel: key >= 2026 ? 'scheduled' : 'release year' };
+  return { label: String(key), sublabel: key > 2026 ? 'scheduled' : 'release year' };
 }
 
 /**

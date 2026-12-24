@@ -16,5 +16,5 @@ export const UNIVERSES = [
   { id: 'mcu', label: 'Marvel · MCU', href: '/', ready: true },
   { id: 'dc', label: 'DC', href: null, ready: false },
   { id: 'starwars', label: 'Star Wars', href: null, ready: false },
-  { id: 'middleearth', label: 'Middle-earth', href: null, ready: false },
+  { id: 'middleearth', label: 'Middle-earth', href: '/middle-earth', ready: true },
 ] as const;

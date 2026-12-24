@@ -77,3 +77,13 @@ test('edge paths are valid svg cubic curves', () => {
     assert.ok(!path.includes('NaN'), `NaN in path for ${link.from}->${link.to}`);
   }
 });
+
+test('released films with no story date appear separately from announced films', () => {
+  const story = computeLayout(entries, tracks, 'story');
+  const column = id => story.columns.find(c => c.x === story.placed.get(id).x + NODE_W / 2);
+  assert.equal(column('doom').label, 'Undated');
+  assert.equal(column('sw').label, 'Announced');
+  assert.equal(column('bnd').label, '2028');
+  const release = computeLayout(entries, tracks, 'release');
+  assert.equal(release.columns.find(c => c.key === 2026).sublabel, 'release year');
+});

@@ -37,7 +37,7 @@ export default function TitleIndex({ entries, heading = 'Every title on this map
                 <Link href={`/mcu/${entry.slug}`}>
                   <span className={styles.title}>{entry.title}</span>
                   <span className={styles.meta}>
-                    {TYPE_LABEL[entry.type]} · {entry.inUniverseLabel} · released {formatRelease(entry.releaseDate)}
+                    {TYPE_LABEL[entry.type]} · {entry.inUniverseLabel} · {entry.confidence === 'future' ? 'scheduled' : 'released'} {formatRelease(entry.releaseDate)}
                   </span>
                 </Link>
               </li>

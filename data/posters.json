@@ -637,19 +637,19 @@
       "tmdbType": "tv",
       "tmdbId": 213375,
       "tmdbTitle": "VisionQuest",
-      "tmdbDate": "2026-10-14",
-      "posterPath": "/xK27l5uwaVyZSlENWnmLlWwDQNS.jpg",
+      "tmdbDate": "2026-10-13",
+      "posterPath": "/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
       "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg"
     },
     "ddba2": {
       "id": "ddba2",
       "resolved": true,
       "tmdbType": "tv",
-      "tmdbId": 318417,
-      "tmdbTitle": "Daredevil: Born Again Official Podcast",
-      "tmdbDate": "2026-03-17",
-      "posterPath": "/pXr32DqmkiEJTQbpf9u6JRgPPzB.jpg",
-      "backdropPath": "/yea7VjmPCNuGI0WyfbeTgPVJVUs.jpg"
+      "tmdbId": 202555,
+      "tmdbTitle": "Daredevil: Born Again (S2)",
+      "tmdbDate": "2026-03-24",
+      "posterPath": "/timvsedxh5ce795tsv6EDTZmmXW.jpg",
+      "backdropPath": null
     },
     "doom": {
       "id": "doom",

@@ -2,7 +2,7 @@ import { z } from 'zod';
 
 export const ENTRY_TYPES = ['film', 'series', 'special', 'oneshot', 'anim'] as const;
 export const CONNECTION_KINDS = ['seq', 'setup', 'char', 'branch', 'inf'] as const;
-export const CONFIDENCE = ['ok', 'approx', 'tv', 'future', 'pending', 'alt'] as const;
+export const CONFIDENCE = ['ok', 'approx', 'tv', 'future', 'pending', 'undated', 'alt'] as const;
 /** How an event relates to the entry's main span. */
 export const EVENT_KINDS = ['main', 'flashback', 'timeTravel', 'epilogue'] as const;
 

@@ -1706,10 +1706,10 @@
       "track": "street",
       "type": "film",
       "phase": 6,
-      "confidence": "pending",
-      "summary": null,
-      "context": "Directed by Destin Daniel Cretton, with Tom Holland and Zendaya returning alongside Sadie Sink, Jon Bernthal as the Punisher, Mark Ruffalo as Bruce Banner and Michael Mando. No verified account of the plot has been written here yet.",
-      "contextSource": "reported",
+      "confidence": "approx",
+      "summary": "Four years after everyone forgot Peter Parker, Spider-Man patrols New York alone. A change in his powers forces Peter to reckon with what is happening to his body.",
+      "context": null,
+      "contextSource": null,
       "inUniverseStart": 2028,
       "inUniverseEnd": 2028,
       "events": [],
@@ -1720,15 +1720,15 @@
       "slug": "visionquest",
       "title": "VisionQuest",
       "inUniverseYear": 2027,
-      "inUniverseLabel": "TBA",
+      "inUniverseLabel": "Year unknown",
       "releaseDate": "2026-10-14",
       "track": "mystic",
       "type": "series",
       "phase": 6,
-      "confidence": "future",
-      "summary": null,
-      "context": "Marvel's premise: Vision, rebooted and escaped from those who wanted to weaponise him, is in hiding and consults the AI personas inside his own programming — F.R.I.D.A.Y., E.D.I.T.H., J.A.R.V.I.S. and Ultron. A bounty on his head puts him on the run with Thomas Shepard, a boy who may be his son. Paul Bettany returns, with James Spader as Ultron; Terry Matalas showruns. It closes the arc begun in WandaVision and continued in Agatha All Along.",
-      "contextSource": "official",
+      "confidence": "undated",
+      "summary": "Hunted for a bounty, Vision turns to the voices in his own programming for help. One of them belongs to Ultron.",
+      "context": null,
+      "contextSource": null,
       "inUniverseStart": 2027,
       "inUniverseEnd": 2027,
       "events": [],
@@ -1739,15 +1739,15 @@
       "slug": "daredevil-born-again-s2",
       "title": "Daredevil: Born Again (S2)",
       "inUniverseYear": 2027,
-      "inUniverseLabel": "TBA",
+      "inUniverseLabel": "Year unknown",
       "releaseDate": "2026-03-24",
       "track": "street",
       "type": "series",
       "phase": 6,
-      "confidence": "pending",
-      "summary": null,
-      "context": "Charlie Cox and Vincent D'Onofrio return as Matt Murdock and Wilson Fisk, joined by Krysten Ritter reprising Jessica Jones and Matthew Lillard. No verified account of the season's events has been written here yet.",
-      "contextSource": "reported",
+      "confidence": "undated",
+      "summary": "Mayor Wilson Fisk has outlawed vigilantism in New York. Matt Murdock goes underground to build a resistance against the mayor who has made Daredevil his most wanted fugitive.",
+      "context": null,
+      "contextSource": null,
       "inUniverseStart": 2027,
       "inUniverseEnd": 2027,
       "events": [],
@@ -1758,15 +1758,15 @@
       "slug": "avengers-doomsday",
       "title": "Avengers: Doomsday",
       "inUniverseYear": 2028,
-      "inUniverseLabel": "TBA",
+      "inUniverseLabel": "Year unknown",
       "releaseDate": "2026-12-16",
       "track": "avg",
       "type": "film",
       "phase": 6,
-      "confidence": "future",
-      "summary": null,
-      "context": "Marvel's own logline: heroes from three distinct universes are set on a deadly collision course against an existential threat. Directed by Joe and Anthony Russo, with Robert Downey Jr. as Doctor Doom and Chris Evans returning for the first time since Endgame.",
-      "contextSource": "official",
+      "confidence": "undated",
+      "summary": "Victor von Doom threatens three universes. The Avengers, the Fantastic Four and the X-Men find their worlds on a collision course.",
+      "context": null,
+      "contextSource": null,
       "inUniverseStart": 2028,
       "inUniverseEnd": 2028,
       "events": [],
@@ -2375,8 +2375,8 @@
     {
       "from": "wv",
       "to": "vq",
-      "kind": "inf",
-      "note": "Announced follow-up to White Vision"
+      "kind": "seq",
+      "note": "The rebuilt Vision returns after recovering his memories in Westview."
     },
     {
       "from": "ffh",
@@ -2505,34 +2505,22 @@
       "note": "Direct spin-off of the zombie episode"
     },
     {
-      "from": "quant",
-      "to": "doom",
-      "kind": "inf",
-      "note": "The Council of Kangs was planted as the multiverse threat"
-    },
-    {
       "from": "thunder",
       "to": "doom",
-      "kind": "inf",
-      "note": "The \"New Avengers\" point straight at the next crossover"
+      "kind": "char",
+      "note": "The New Avengers face Doom alongside other teams."
     },
     {
       "from": "mom",
       "to": "doom",
       "kind": "inf",
-      "note": "Incursions between universes as the announced mechanic"
+      "note": "Reed Richards explains how a collision between universes can destroy them."
     },
     {
       "from": "ff4",
       "to": "doom",
-      "kind": "inf",
-      "note": "Announced crossover between Earth-828 and the MCU"
-    },
-    {
-      "from": "dpw",
-      "to": "doom",
-      "kind": "inf",
-      "note": "The post-TVA multiverse opens the road to the crossover"
+      "kind": "char",
+      "note": "The Fantastic Four join the fight against Doom."
     },
     {
       "from": "doom",
@@ -2555,8 +2543,8 @@
     {
       "from": "punisher",
       "to": "bnd",
-      "kind": "inf",
-      "note": "Reported to set up Frank Castle’s part in Brand New Day"
+      "kind": "char",
+      "note": "Frank Castle crosses paths with Spider-Man in New York."
     },
     {
       "from": "avengers",

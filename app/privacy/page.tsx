@@ -47,7 +47,7 @@ export default function PrivacyPage() {
 
       <h2>Third parties</h2>
       <p>
-        Poster artwork is loaded from an external image host, which receives the request for the image
+        Posters and book covers load from TMDB and Open Library. Each host receives the request for its image
         as any image host would, and the site itself is hosted by a third-party platform that processes
         requests to deliver these pages. Neither receives anything that identifies you beyond what a
         normal web request carries.

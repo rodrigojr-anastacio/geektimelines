@@ -38,7 +38,7 @@ const QUERY_OVERRIDES = {
   loki1: { q: 'Loki', type: 'tv' },
   loki2: { q: 'Loki', type: 'tv' },
   ddba: { q: 'Daredevil: Born Again', type: 'tv' },
-  ddba2: { q: 'Daredevil: Born Again', type: 'tv' },
+  ddba2: { series: 202555, season: 2 },
 };
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -85,6 +85,10 @@ function pick(results, wantedYear) {
 
 async function resolve(entry) {
   const override = QUERY_OVERRIDES[entry.id];
+  if (override?.season) {
+    const season = await tmdb(`/tv/${override.series}/season/${override.season}`);
+    return shape(entry, 'tv', { ...season, id: override.series, name: entry.title, first_air_date: season.air_date });
+  }
   const type = override?.type ?? (entry.type === 'series' || entry.type === 'anim' ? 'tv' : 'movie');
   const query = override?.q ?? cleanTitle(entry.title);
   const year = entry.releaseDate ? entry.releaseDate.slice(0, 4) : undefined;

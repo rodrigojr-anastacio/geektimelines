@@ -156,3 +156,12 @@ test('a phase is either one of the six or explicitly absent', () => {
     );
   }
 });
+
+test('December 2026 catalog uses released summaries and the Daredevil series artwork', () => {
+  for (const id of ['doom', 'vq', 'ddba2', 'bnd']) {
+    const item = universe.entries.find(e => e.id === id);
+    assert.ok(item.summary);
+    assert.notEqual(item.confidence, 'future');
+  }
+  assert.equal(posters.entries.ddba2.tmdbId, posters.entries.ddba.tmdbId);
+});

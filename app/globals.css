@@ -147,7 +147,13 @@ h1, h2, h3, h4 {
 .page a { color: var(--accent); text-underline-offset: 3px; }
 
 @media (max-width: 900px) {
-  .universes { display: none; }
+  .universe-link[aria-disabled] { display: none; }
+  .universes { gap: 10px; }
+  .universe-link { font-size: 12px; }
+  @media (max-width: 440px) {
+    .site-header .text-link, .site-header .grow { display: none; }
+    .site-header { justify-content: space-between; }
+  }
   .wordmark { font-size: 18px; }
   .site-header { gap: 14px; padding: 0 14px; }
 }
@@ -167,4 +173,15 @@ h1, h2, h3, h4 {
   width: 1px; height: 1px;
   padding: 0; margin: -1px;
   overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+body:has(.site-header [href="/middle-earth"][data-active="true"]) {
+  --paper: #0d1c19;
+  --surface: #182824;
+  --ink: #fff6df;
+  --ink-70: #d0d4c3;
+  --ink-45: #bbc3b4;
+  --ink-25: #90998b;
+  --accent: #efcc86;
+  --rule: #daba793d;
 }

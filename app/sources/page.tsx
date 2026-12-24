@@ -17,7 +17,24 @@ export default function SourcesPage() {
         rather than smoothed over.
       </p>
 
-      <h2>What is on this map, and why</h2>
+      <h2 id="middle-earth" style={{ scrollMarginTop: 85 }}>Middle-earth</h2>
+      <p>
+        The <Link href="/middle-earth">atlas</Link> follows five books and selected adaptations.
+        T.A. means Third Age. Dates follow the main events in Appendix B, “The Tale of Years,”
+        in <a href="https://www.tolkienestate.com/writing/the-lord-of-the-rings/">The Lord of the Rings</a>.
+        Helm’s story comes from Appendix A, “The House of Eorl.” Film dates on the story axis
+        refer to their literary counterparts. The films compress events, especially the years
+        between Bilbo’s party and Frodo leaving home.
+      </p>
+      <p>
+        The Rings of Power rearranges the Second Age, so seasons have no assigned book year.
+        <a href="https://www.aboutamazon.com/news/entertainment/prime-video-november-films-shows-sports-2026"> Prime Video’s November guide</a> places season three five years after Eregion falls.
+        The illustrated map is approximate. Lines link scenes across different characters and
+        places. Beleriand before its destruction and the island of Númenor lie outside this map.
+        Release order uses first publication or premiere year. Covers come from Open Library
+        and posters from TMDB.
+      </p>
+      <h2>Marvel Cinematic Universe</h2>
       <p>
         <strong>Inclusion follows one list:</strong> the <em>MCU Complete Timeline</em> that Marvel
         publishes on the Disney+ brand page, which breaks films and TV seasons out individually. If a
@@ -27,7 +44,7 @@ export default function SourcesPage() {
         timeline, because Marvel places it there.
       </p>
       <p>
-        Four titles here go beyond that list, because it has not caught up with them yet:{' '}
+        The following titles supplement the June 2026 edition of that list:{' '}
         <em>Spider-Man: Brand New Day</em>, <em>VisionQuest</em>, <em>Avengers: Doomsday</em> and{' '}
         <em>Avengers: Secret Wars</em>. One title is here despite <em>not</em> being on it:{' '}
         <em>Agent Carter</em>, which chronology guides commonly include and which is marked ≈ with that
@@ -48,7 +65,7 @@ export default function SourcesPage() {
       </p>
       <p>
         <strong>Release dates</strong> are theatrical and streaming premiere dates, verified against
-        TMDB. Dates from 2026 onward are scheduled and may shift.
+        TMDB. International openings can precede the US release. Future dates may shift. A question mark marks a released title with no confirmed story year.
       </p>
 
       <h2>Chronology inside an entry</h2>
@@ -106,6 +123,13 @@ export default function SourcesPage() {
       </p>
 
       <h2>Sources</h2>
+      <p>
+        December 2026 updates draw on the listings for{' '}
+        <a href="https://www.themoviedb.org/movie/1003596">Avengers: Doomsday</a>,{' '}
+        <a href="https://www.sonypictures.com/movies/spidermanbrandnewday">Spider-Man: Brand New Day</a>,{' '}
+        <a href="https://press.disneyplus.com/news/next-on-disney-plus-october-2026">VisionQuest</a> and{' '}
+        <a href="https://thewaltdisneycompany.com/news/daredevil-born-again-season-2/">Daredevil: Born Again</a>.
+      </p>
       <ul>
         <li>Marvel.com / Disney+ — <em>MCU Complete Timeline</em> viewing guide</li>
         <li>ScreenRant — MCU chronological order with the years from Marvel&rsquo;s official 2023 timeline book</li>

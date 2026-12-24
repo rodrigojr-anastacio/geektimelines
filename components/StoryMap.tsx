@@ -37,6 +37,7 @@ const CONFIDENCE: Record<string, { mark: string; note: string }> = {
   approx: { mark: '≈', note: 'In-universe year not officially confirmed. The placement follows the consensus of chronology guides and the title’s own internal references.' },
   tv: { mark: '≈', note: 'A Marvel Television production. It appears in chronology guides, but its canon status inside Marvel Studios’ official timeline is debated.' },
   future: { mark: '⧗', note: 'Announced title with no officially released plot material. Its position is provisional and no summary was written, to avoid inventing content.' },
+  undated: { mark: '?', note: 'This title has been released. Its story year remains unconfirmed.' },
   pending: { mark: '⧗', note: 'Already released, but this map has no verified summary yet. Nothing was written rather than guessing at the plot.' },
   alt: { mark: '✦', note: 'Not part of the main timeline axis. It sits here only for readability.' },
 };
@@ -692,7 +693,7 @@ export default function StoryMap({ entries, tracks, connections, posters }: Stor
                 <h2 className={styles.drawerTitle}>{selectedEntry.title}</h2>
                 <div className={styles.pillRow}>
                   <span className={styles.pill}>{selectedEntry.inUniverseLabel}</span>
-                  <span className={styles.pill}>Released {formatRelease(selectedEntry.releaseDate)}</span>
+                  <span className={styles.pill}>{selectedEntry.confidence === 'future' ? 'Scheduled' : 'Released'} {formatRelease(selectedEntry.releaseDate)}</span>
                 </div>
                 {selectedEntry.summary ? (
                   <p className={styles.summary}>{selectedEntry.summary}</p>

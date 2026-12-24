@@ -65,6 +65,7 @@ export const CONFIDENCE_NOTE: Record<string, { mark: string; label: string; note
     label: 'Not released yet',
     note: 'Announced title with no officially released plot material. Its position is provisional and no summary was written here, to avoid inventing content.',
   },
+  undated: { mark: '?', label: 'Year unknown', note: 'This title has been released. Its story year remains unconfirmed.' },
   pending: {
     mark: '⧗',
     label: 'Summary pending',

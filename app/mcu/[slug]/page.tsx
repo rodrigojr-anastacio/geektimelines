@@ -66,7 +66,7 @@ export default async function EntryPage({ params }: { params: Promise<{ slug: st
             <h1 className={styles.title}>{entry.title}</h1>
             <dl className={styles.facts}>
               <div><dt>In-universe</dt><dd>{entry.inUniverseLabel}</dd></div>
-              <div><dt>Released</dt><dd>{formatRelease(entry.releaseDate)}</dd></div>
+              <div><dt>{entry.confidence === 'future' ? 'Scheduled' : 'Released'}</dt><dd>{formatRelease(entry.releaseDate)}</dd></div>
               <div><dt>Thread</dt><dd>{track?.name ?? entry.track}</dd></div>
             </dl>
           </div>
